@@ -1,7 +1,7 @@
 {
 	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
 	"name": "sagmans.autocompact",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"title": "Auto-compact",
 	"description": "Compacts a session's context at a fixed token threshold instead of a share of the model's window: a hard limit for every model, with automatic compaction and the run continuing after it."
 }
