@@ -1,0 +1,2 @@
+ccn=18
+ccn_reason=The existing config validator predates the shared complexity gate; keep below this ceiling and split it before raising the limit.

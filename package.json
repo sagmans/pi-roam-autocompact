@@ -1,0 +1,42 @@
+{
+	"name": "sagmans-pi-roam-autocompact",
+	"version": "0.1.0",
+	"description": "Compacts a session's context at a fixed token threshold instead of a share of the model's window: a hard limit for every model, with automatic compaction and the run continuing after it.",
+	"license": "MIT-NC",
+	"files": [
+		"plugin.json",
+		"plugin.ts",
+		"worker.ts",
+		"policy.ts",
+		"autocompact.json",
+		"README.md",
+		"CHANGELOG.md",
+		"SECURITY.md",
+		"LICENSE"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/sagmans/pi-roam-autocompact.git"
+	},
+	"type": "module",
+	"engines": {
+		"node": ">=26.15.1"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-roam": "^1.10.0"
+	},
+	"devDependencies": {
+		"@earendil-works/pi-roam": "1.11.0",
+		"@biomejs/biome": "2.3.5",
+		"@types/node": "22.19.19",
+		"typescript": "7.1.1-rc"
+	},
+	"overrides": {
+		"semver": "7.8.6"
+	},
+	"scripts": {
+		"format": "biome check --write .",
+		"check": "tsc -p . && biome check --error-on-warnings . && pi-roam plugin check .",
+		"test": "node --disable-warning=ExperimentalWarning --import @earendil-works/pi-roam/v1/testing/register --test --test-timeout=120000 \"test/*.test.ts\""
+	}
+}
